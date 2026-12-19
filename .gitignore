@@ -1,0 +1,32 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs, captures & databases
+*.log
+*.db
+*.db-shm
+*.db-wal
+captures/
+downloads/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
