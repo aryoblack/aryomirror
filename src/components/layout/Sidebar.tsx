@@ -1,5 +1,6 @@
 import {
   BookOpen,
+  Heart,
   LayoutDashboard,
   Smartphone,
   MonitorPlay,
@@ -9,6 +10,7 @@ import {
   Settings,
 } from "lucide-react";
 import type { NavSection } from "../../types/ipc";
+import { openSupportUrl } from "../../services/tauriClient";
 
 interface SidebarProps {
   activeSection: NavSection;
@@ -66,7 +68,20 @@ export function Sidebar({ activeSection, onSelectSection, appVersion }: SidebarP
         })}
       </nav>
 
-      <div className="border-t border-slate-800 p-4">
+      <div className="space-y-2.5 border-t border-slate-800 p-4">
+        <button
+          type="button"
+          onClick={() => void openSupportUrl()}
+          title="Dukung pengembang di Saweria (https://saweria.co/aryocoding)"
+          className="flex w-full items-center justify-between rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-medium text-amber-200 transition-colors hover:border-amber-400/60 hover:bg-amber-500/20"
+        >
+          <span className="flex items-center gap-2">
+            <Heart className="h-3.5 w-3.5 text-amber-400" />
+            <span>Dukung via Saweria</span>
+          </span>
+          <span className="text-[10px] text-amber-300/80">aryocoding</span>
+        </button>
+
         <div className="rounded-lg bg-[#1E293B]/80 p-3 text-xs">
           <div className="flex items-center justify-between">
             <span className="font-medium text-[#F8FAFC]">Engine Target</span>

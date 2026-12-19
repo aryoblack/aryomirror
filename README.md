@@ -58,5 +58,11 @@ npm run tauri build
 ## Known Limitations
 
 - Live mirroring, input injection, screenshot capture, and file transfer require a physical Android device (or emulator) with **USB Debugging** / **Wireless Debugging** enabled.
-- Local screen recordings are saved as raw `.h264` Annex-B elementary streams; remuxing to `.mp4` container is not bundled.
 - WebCodecs hardware decoding depends on WebView2 GPU/codec support on the host machine; unsupported environments automatically fall back to diagnostic mode.
+
+---
+
+## Support the Developer
+
+If you find **AryoMirror** useful, you can support ongoing development via Saweria:
+- **Saweria**: https://saweria.co/aryocoding

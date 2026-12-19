@@ -1,7 +1,9 @@
 import {
   BookOpen,
   CheckCircle2,
+  ExternalLink,
   FolderKanban,
+  Heart,
   HelpCircle,
   MonitorPlay,
   Smartphone,
@@ -9,6 +11,7 @@ import {
   Video,
   Wifi,
 } from "lucide-react";
+import { openSupportUrl } from "../services/tauriClient";
 
 export function GuidePage() {
   return (
@@ -180,6 +183,31 @@ export function GuidePage() {
           </div>
         </div>
       </GuideSection>
+
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-amber-500/30 bg-amber-500/10 p-5">
+        <div className="flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/20 text-amber-300">
+            <Heart className="h-5 w-5" />
+          </div>
+          <div>
+            <h4 className="text-sm font-semibold text-[#F8FAFC]">
+              Dukung Pengembangan AryoMirror
+            </h4>
+            <p className="text-xs text-[#CBD5E1]">
+              Merasa terbantu dengan AryoMirror? Dukung pengembang melalui Saweria di{" "}
+              <span className="font-mono text-amber-300">https://saweria.co/aryocoding</span>.
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => void openSupportUrl()}
+          className="inline-flex items-center gap-2 rounded-lg bg-amber-500 px-4 py-2 text-xs font-semibold text-slate-950 transition-colors hover:bg-amber-400"
+        >
+          <span>Traktir di Saweria</span>
+          <ExternalLink className="h-3.5 w-3.5" />
+        </button>
+      </div>
     </div>
   );
 }

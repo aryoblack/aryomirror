@@ -86,6 +86,7 @@ pub fn run() {
             commands::reveal_in_explorer,
             commands::check_for_updates,
             commands::download_and_install_update,
+            commands::open_support_url,
         ])
         .build(tauri::generate_context!())
         .expect("error while building AryoMirror Tauri application")

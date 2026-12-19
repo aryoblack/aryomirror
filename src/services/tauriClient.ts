@@ -388,3 +388,11 @@ export async function downloadAndInstallUpdate(
     installerName,
   });
 }
+
+export async function openSupportUrl(): Promise<void> {
+  if (!isTauriRuntime()) {
+    window.open("https://saweria.co/aryocoding", "_blank", "noopener,noreferrer");
+    return;
+  }
+  return invoke<void>("open_support_url");
+}

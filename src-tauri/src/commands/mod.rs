@@ -438,3 +438,15 @@ pub async fn download_and_install_update(
 ) -> AppResult<String> {
     download_and_launch_installer(&state, &installer_url, &installer_name).await
 }
+
+#[tauri::command]
+pub fn open_support_url() -> AppResult<()> {
+    const SAWERIA_URL: &str = "https://saweria.co/aryocoding";
+    #[cfg(windows)]
+    {
+        std::process::Command::new("rundll32")
+            .args(["url.dll,FileProtocolHandler", SAWERIA_URL])
+            .spawn()?;
+    }
+    Ok(())
+}
