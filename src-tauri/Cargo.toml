@@ -1,6 +1,6 @@
 [package]
 name = "aryomirror"
-version = "0.1.0"
+version = "0.2.0"
 description = "Production-quality Windows Android screen mirroring and remote control desktop application"
 authors = ["Aryo"]
 edition = "2021"

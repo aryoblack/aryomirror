@@ -104,7 +104,7 @@ export function App() {
       case "settings":
         return (
           <SettingsPage
-            appVersion={env?.appVersion ?? "0.1.0"}
+            appVersion={env?.appVersion ?? "0.2.0"}
             onAdbUpdated={() => void loadEnvironment()}
           />
         );
@@ -117,7 +117,7 @@ export function App() {
         <Sidebar
           activeSection={activeSection}
           onSelectSection={setActiveSection}
-          appVersion={env?.appVersion ?? "0.1.0"}
+          appVersion={env?.appVersion ?? "0.2.0"}
         />
       )}
 
